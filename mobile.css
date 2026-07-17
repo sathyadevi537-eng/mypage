@@ -1,0 +1,299 @@
+/* ==========================
+   MOBILE VIEW CSS
+========================== */
+
+
+@media(max-width:768px){
+
+
+/* BODY */
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+
+
+/* NAVBAR */
+
+header{
+
+    position:relative;
+
+}
+
+
+nav{
+
+    width:100%;
+
+    flex-direction:column;
+
+    padding:15px;
+
+}
+
+
+.logo{
+
+    font-size:24px;
+
+}
+
+
+nav ul{
+
+    flex-direction:column;
+
+    text-align:center;
+
+    margin-top:15px;
+
+}
+
+
+nav ul li{
+
+    margin:10px 0;
+
+}
+
+
+
+/* HERO */
+
+.hero{
+
+    height:auto;
+
+    min-height:100vh;
+
+    padding:80px 20px 40px;
+
+
+    background-position:center;
+
+}
+
+
+
+/* PROFILE IMAGE FIX */
+
+.profile{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+
+
+.profile img{
+
+    width:150px;
+
+    height:150px;
+
+    display:block;
+
+    object-fit:cover;
+
+}
+
+
+
+/* TEXT */
+
+.hero h1{
+
+    font-size:30px;
+
+}
+
+
+.hero h2{
+
+    font-size:20px;
+
+}
+
+
+.summary{
+
+    font-size:15px;
+
+}
+
+
+
+/* SECTION */
+
+section{
+
+    padding:60px 20px;
+
+}
+
+
+.title{
+
+    font-size:26px;
+
+}
+
+
+
+/* ABOUT */
+
+#about p{
+
+    font-size:15px;
+
+    text-align:justify;
+
+}
+
+
+
+/* EXPERIENCE */
+
+.card{
+
+    padding:20px;
+
+}
+
+
+
+/* PROJECT */
+
+.project-card{
+
+    padding:20px;
+
+}
+
+
+
+/* SKILLS */
+
+.skills{
+
+    flex-direction:column;
+
+    align-items:center;
+
+}
+
+
+.skill{
+
+    width:90%;
+
+    text-align:center;
+
+}
+
+
+
+/* ASSIGNMENT */
+
+.assignment-grid{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.assignment-card{
+
+    padding:20px;
+
+}
+
+
+
+/* CONTACT */
+
+.contact-box p{
+
+    font-size:16px;
+
+}
+
+
+input,
+textarea{
+
+    width:100%;
+
+}
+
+
+
+/* BACKGROUND IMAGE MOBILE FIX */
+
+#about,
+#experience,
+#projects,
+#skills,
+#assignment{
+
+    background-attachment:scroll;
+
+    background-position:center;
+
+}
+
+
+
+}
+
+
+
+/* SMALL MOBILE */
+
+@media(max-width:480px){
+
+
+.profile img{
+
+    width:120px;
+
+    height:120px;
+
+}
+
+
+.hero h1{
+
+    font-size:25px;
+
+}
+
+
+.hero h2{
+
+    font-size:18px;
+
+}
+
+
+.title{
+
+    font-size:22px;
+
+}
+
+
+.btn{
+
+    padding:12px 25px;
+
+}
+
+
+}
